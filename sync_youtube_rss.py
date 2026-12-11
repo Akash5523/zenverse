@@ -5,7 +5,7 @@ import xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
 CHANNEL_ID = "UChVTPkDu6nZAZ0kGZS0CRYw"  # Replace with your UC... YouTube Channel ID
-SITE_URL = "https://YOUR-SITE-URL"  # e.g. https://zenverse.pages.dev
+SITE_URL = "https://akash5523.github.io/zenverse"  # e.g. https://zenverse.pages.dev
 
 RSS_URL = f"https://www.youtube.com/feeds/videos.xml?channel_id={CHANNEL_ID}"
 NS = {
