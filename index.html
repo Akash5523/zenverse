@@ -1,406 +1,481 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ZENVERSE (@the_zentraveler) — Gameplay, Travel Vlogs & Shorts Hub</title>
-  <meta name="description" content="Official video hub for ZENVERSE (@the_zentraveler). Watch Call of Duty Mobile sniper highlights, travel vlogs, wildlife moments, and Shorts." />
-  <meta name="robots" content="index, follow" />
-  <link rel="canonical" href="https://akash5523.github.io/zenverse/" />
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="google-site-verification"
+      content="QhPOlItq44eqtrRCdBA32Iuwj98R6bHQgIz1xPBjPJY"
+    />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>
+      ZENVERSE (@the_zentraveler) — Gameplay, Travel Vlogs & Shorts Hub
+    </title>
+    <meta
+      name="description"
+      content="Official video hub for ZENVERSE (@the_zentraveler). Watch Call of Duty Mobile sniper highlights, travel vlogs, wildlife moments, and Shorts."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://akash5523.github.io/zenverse/" />
 
-  <meta property="og:title" content="ZENVERSE — Gameplay, Travel & Shorts Hub" />
-  <meta property="og:description" content="Call of Duty sniper highlights, travel vlogs, and Shorts by @the_zentraveler." />
-  <meta property="og:type" content="website" />
+    <meta
+      property="og:title"
+      content="ZENVERSE — Gameplay, Travel & Shorts Hub"
+    />
+    <meta
+      property="og:description"
+      content="Call of Duty sniper highlights, travel vlogs, and Shorts by @the_zentraveler."
+    />
+    <meta property="og:type" content="website" />
 
-  <style>
-    :root {
-      --bg: #080c14;
-      --surface: #111827;
-      --surface-2: #0d1320;
-      --border: #1e293b;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --accent-glow: rgba(56, 189, 248, 0.22);
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.6;
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-    }
-
-    .hero {
-      padding: 56px 20px 36px;
-      text-align: center;
-      background: radial-gradient(circle at 50% 0%, var(--accent-glow), transparent 65%);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .handle-pill {
-      display: inline-block;
-      padding: 5px 14px;
-      border-radius: 999px;
-      background: rgba(56, 189, 248, 0.12);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      color: var(--accent);
-      font-size: 0.82rem;
-      font-weight: 700;
-      letter-spacing: 0.4px;
-      margin-bottom: 14px;
-    }
-
-    h1 {
-      font-size: clamp(2rem, 4.5vw, 3rem);
-      font-weight: 800;
-      letter-spacing: -0.03em;
-      margin-bottom: 10px;
-    }
-
-    .hero p {
-      max-width: 620px;
-      margin: 0 auto 24px;
-      color: var(--muted);
-      font-size: 1rem;
-    }
-
-    .cta-row {
-      display: flex;
-      gap: 12px;
-      justify-content: center;
-      flex-wrap: wrap;
-    }
-
-    .btn {
-      padding: 10px 20px;
-      border-radius: 10px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      transition: transform 0.18s ease, opacity 0.18s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .btn:hover { transform: translateY(-2px); }
-
-    .btn-primary {
-      background: var(--accent);
-      color: #04101d;
-      box-shadow: 0 6px 22px var(--accent-glow);
-    }
-
-    .btn-secondary {
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    .container {
-      width: 100%;
-      max-width: 1120px;
-      margin: 0 auto;
-      padding: 32px 20px 56px;
-      flex: 1;
-    }
-
-    .top-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 14px;
-      margin-bottom: 32px;
-    }
-
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-    }
-
-    .filter-btn {
-      background: var(--surface);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      padding: 8px 16px;
-      border-radius: 999px;
-      cursor: pointer;
-      font-size: 0.88rem;
-      font-weight: 600;
-      transition: all 0.18s ease;
-    }
-
-    .filter-btn:hover, .filter-btn.active {
-      background: var(--accent);
-      color: #04101d;
-      border-color: var(--accent);
-    }
-
-    .sync-status {
-      font-size: 0.82rem;
-      color: var(--muted);
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      padding: 6px 12px;
-      border-radius: 999px;
-    }
-
-    .section-title {
-      font-size: 1.25rem;
-      font-weight: 700;
-      margin-bottom: 18px;
-    }
-
-    .video-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-      gap: 22px;
-      margin-bottom: 44px;
-    }
-
-    .shorts-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(230px, 280px));
-      gap: 20px;
-      margin-bottom: 44px;
-    }
-
-    .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      transition: transform 0.2s ease, border-color 0.2s ease;
-    }
-
-    .card:hover {
-      transform: translateY(-3px);
-      border-color: rgba(56, 189, 248, 0.5);
-    }
-
-    .thumb-wrap {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 9;
-      background: #05080f;
-      cursor: pointer;
-      overflow: hidden;
-    }
-
-    .shorts-card .thumb-wrap {
-      aspect-ratio: 9 / 16;
-    }
-
-    .thumb-wrap img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      transition: transform 0.3s ease;
-    }
-
-    .shorts-card .thumb-wrap img {
-      object-fit: contain;
-    }
-
-    .card:hover .thumb-wrap img {
-      transform: scale(1.03);
-    }
-
-    .play-badge {
-      position: absolute;
-      inset: 0;
-      display: grid;
-      place-items: center;
-      background: rgba(0, 0, 0, 0.25);
-    }
-
-    .play-circle {
-      width: 54px;
-      height: 54px;
-      border-radius: 50%;
-      background: rgba(56, 189, 248, 0.95);
-      color: #04101d;
-      display: grid;
-      place-items: center;
-      font-size: 1.25rem;
-      font-weight: 800;
-      box-shadow: 0 0 22px rgba(56, 189, 248, 0.55);
-    }
-
-    .thumb-wrap iframe {
-      position: absolute;
-      inset: 0;
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    .card-body {
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .tag {
-      display: inline-block;
-      width: fit-content;
-      font-size: 0.7rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.6px;
-      padding: 3px 9px;
-      border-radius: 6px;
-      margin-bottom: 8px;
-      background: rgba(56, 189, 248, 0.14);
-      color: var(--accent);
-    }
-
-    .tag.gaming { background: rgba(244, 63, 94, 0.15); color: #fb7185; }
-    .tag.travel { background: rgba(16, 185, 129, 0.15); color: #34d399; }
-
-    .card-title {
-      font-size: 1rem;
-      font-weight: 700;
-      margin-bottom: 8px;
-    }
-
-    .card-desc {
-      font-size: 0.86rem;
-      color: var(--muted);
-      margin-bottom: 14px;
-      flex: 1;
-    }
-
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-      font-size: 0.8rem;
-      color: var(--muted);
-    }
-
-    .yt-link {
-      color: var(--accent);
-      text-decoration: none;
-      font-weight: 600;
-    }
-
-    .yt-link:hover { text-decoration: underline; }
-
-    .monetize-box {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 24px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .monetize-box h3 { font-size: 1.15rem; margin-bottom: 4px; }
-    .monetize-box p { color: var(--muted); font-size: 0.9rem; max-width: 620px; }
-
-    footer {
-      text-align: center;
-      padding: 24px 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 0.84rem;
-    }
-  </style>
-</head>
-<body>
-
-  <header class="hero">
-    <div class="handle-pill">ZENVERSE • @the_zentraveler</div>
-    <h1>ZENVERSE Video Hub</h1>
-    <p>Call of Duty sniper highlights, scenic travel & wildlife vlogs, and daily Shorts—kept fast and synced with YouTube.</p>
-    <div class="cta-row">
-      <a href="https://www.youtube.com/@the_zentraveler?sub_confirmation=1" target="_blank" rel="noopener" class="btn btn-primary">Subscribe on YouTube</a>
-      <a href="https://www.instagram.com/the_zentraveler" target="_blank" rel="noopener" class="btn btn-secondary">Instagram @the_zentraveler</a>
-    </div>
-  </header>
-
-  <main class="container">
-    <div class="top-bar">
-      <div class="filter-bar" role="tablist">
-        <button class="filter-btn active" data-filter="all">All Releases</button>
-        <button class="filter-btn" data-filter="gaming">🎯 Gaming & Sniping</button>
-        <button class="filter-btn" data-filter="travel">🏔️ Travel & Vlogs</button>
-        <button class="filter-btn" data-filter="shorts">⚡ Shorts Only</button>
-      </div>
-      <div class="sync-status" id="sync-status">Feed: Built-in snapshot</div>
-    </div>
-
-    <section id="videos-section">
-      <h2 class="section-title">Featured Videos & Vlogs</h2>
-      <div class="video-grid" id="video-grid"></div>
-    </section>
-
-    <section id="shorts-section">
-      <h2 class="section-title">⚡ Trending Shorts</h2>
-      <div class="shorts-grid" id="shorts-grid"></div>
-    </section>
-
-    <section class="monetize-box">
-      <div>
-        <h3>Creator Gear, Editing Setup & Collabs</h3>
-        <p>Gaming setup, travel & wildlife clips, and creator collaborations for @the_zentraveler.</p>
-      </div>
-      <a href="mailto:collab@akash5523.github.io/zenverse" class="btn btn-primary">Get in Touch</a>
-    </section>
-  </main>
-
-  <footer>
-    <p>© <span id="year"></span> ZENVERSE (@the_zentraveler).</p>
-  </footer>
-
-  <script id="schema-script" type="application/ld+json"></script>
-
-  <script>
-    // Fallback list so index.html works immediately even before videos.json exists
-    const FALLBACK_VIDEOS = [
-      {
-        id: "ufsJKlF3cJs",
-        type: "short",
-        category: "gaming",
-        title: "THE LAST STAND | COD Cinematic Gameplay #shorts",
-        desc: "60 seconds of close-quarters sniper clutches and 1v4 Call of Duty Mobile action.",
-        date: "2026-12-11"
+    <style>
+      :root {
+        --bg: #080c14;
+        --surface: #111827;
+        --surface-2: #0d1320;
+        --border: #1e293b;
+        --text: #f8fafc;
+        --muted: #94a3b8;
+        --accent: #38bdf8;
+        --accent-glow: rgba(56, 189, 248, 0.22);
       }
-    ];
 
-    let currentVideos = FALLBACK_VIDEOS;
-    let activeFilter = "all";
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
 
-    document.getElementById("year").textContent = new Date().getFullYear();
+      body {
+        font-family:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        background: var(--bg);
+        color: var(--text);
+        line-height: 1.6;
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
 
-    function createCard(item) {
-      const isShort = item.type === "short";
-      const ytUrl = isShort
-        ? `https://www.youtube.com/shorts/${item.id}`
-        : `https://www.youtube.com/watch?v=${item.id}`;
-      const thumbUrl = `https://i.ytimg.com/vi/${item.id}/hqdefault.jpg`;
+      .hero {
+        padding: 56px 20px 36px;
+        text-align: center;
+        background: radial-gradient(
+          circle at 50% 0%,
+          var(--accent-glow),
+          transparent 65%
+        );
+        border-bottom: 1px solid var(--border);
+      }
 
-      const card = document.createElement("article");
-      card.className = `card ${isShort ? "shorts-card" : ""}`;
+      .handle-pill {
+        display: inline-block;
+        padding: 5px 14px;
+        border-radius: 999px;
+        background: rgba(56, 189, 248, 0.12);
+        border: 1px solid rgba(56, 189, 248, 0.35);
+        color: var(--accent);
+        font-size: 0.82rem;
+        font-weight: 700;
+        letter-spacing: 0.4px;
+        margin-bottom: 14px;
+      }
 
-      card.innerHTML = `
+      h1 {
+        font-size: clamp(2rem, 4.5vw, 3rem);
+        font-weight: 800;
+        letter-spacing: -0.03em;
+        margin-bottom: 10px;
+      }
+
+      .hero p {
+        max-width: 620px;
+        margin: 0 auto 24px;
+        color: var(--muted);
+        font-size: 1rem;
+      }
+
+      .cta-row {
+        display: flex;
+        gap: 12px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        padding: 10px 20px;
+        border-radius: 10px;
+        font-weight: 600;
+        font-size: 0.92rem;
+        text-decoration: none;
+        transition:
+          transform 0.18s ease,
+          opacity 0.18s ease;
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        color: #04101d;
+        box-shadow: 0 6px 22px var(--accent-glow);
+      }
+
+      .btn-secondary {
+        background: var(--surface);
+        color: var(--text);
+        border: 1px solid var(--border);
+      }
+
+      .container {
+        width: 100%;
+        max-width: 1120px;
+        margin: 0 auto;
+        padding: 32px 20px 56px;
+        flex: 1;
+      }
+
+      .top-bar {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        justify-content: space-between;
+        gap: 14px;
+        margin-bottom: 32px;
+      }
+
+      .filter-bar {
+        display: flex;
+        gap: 8px;
+        flex-wrap: wrap;
+      }
+
+      .filter-btn {
+        background: var(--surface);
+        color: var(--muted);
+        border: 1px solid var(--border);
+        padding: 8px 16px;
+        border-radius: 999px;
+        cursor: pointer;
+        font-size: 0.88rem;
+        font-weight: 600;
+        transition: all 0.18s ease;
+      }
+
+      .filter-btn:hover,
+      .filter-btn.active {
+        background: var(--accent);
+        color: #04101d;
+        border-color: var(--accent);
+      }
+
+      .sync-status {
+        font-size: 0.82rem;
+        color: var(--muted);
+        background: var(--surface-2);
+        border: 1px solid var(--border);
+        padding: 6px 12px;
+        border-radius: 999px;
+      }
+
+      .section-title {
+        font-size: 1.25rem;
+        font-weight: 700;
+        margin-bottom: 18px;
+      }
+
+      .video-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+        gap: 22px;
+        margin-bottom: 44px;
+      }
+
+      .shorts-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(230px, 280px));
+        gap: 20px;
+        margin-bottom: 44px;
+      }
+
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        transition:
+          transform 0.2s ease,
+          border-color 0.2s ease;
+      }
+
+      .card:hover {
+        transform: translateY(-3px);
+        border-color: rgba(56, 189, 248, 0.5);
+      }
+
+      .thumb-wrap {
+        position: relative;
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        background: #05080f;
+        cursor: pointer;
+        overflow: hidden;
+      }
+
+      .shorts-card .thumb-wrap {
+        aspect-ratio: 9 / 16;
+      }
+
+      .thumb-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.3s ease;
+      }
+
+      .shorts-card .thumb-wrap img {
+        object-fit: contain;
+      }
+
+      .card:hover .thumb-wrap img {
+        transform: scale(1.03);
+      }
+
+      .play-badge {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        background: rgba(0, 0, 0, 0.25);
+      }
+
+      .play-circle {
+        width: 54px;
+        height: 54px;
+        border-radius: 50%;
+        background: rgba(56, 189, 248, 0.95);
+        color: #04101d;
+        display: grid;
+        place-items: center;
+        font-size: 1.25rem;
+        font-weight: 800;
+        box-shadow: 0 0 22px rgba(56, 189, 248, 0.55);
+      }
+
+      .thumb-wrap iframe {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        border: 0;
+      }
+
+      .card-body {
+        padding: 16px;
+        display: flex;
+        flex-direction: column;
+        flex: 1;
+      }
+
+      .tag {
+        display: inline-block;
+        width: fit-content;
+        font-size: 0.7rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.6px;
+        padding: 3px 9px;
+        border-radius: 6px;
+        margin-bottom: 8px;
+        background: rgba(56, 189, 248, 0.14);
+        color: var(--accent);
+      }
+
+      .tag.gaming {
+        background: rgba(244, 63, 94, 0.15);
+        color: #fb7185;
+      }
+      .tag.travel {
+        background: rgba(16, 185, 129, 0.15);
+        color: #34d399;
+      }
+
+      .card-title {
+        font-size: 1rem;
+        font-weight: 700;
+        margin-bottom: 8px;
+      }
+
+      .card-desc {
+        font-size: 0.86rem;
+        color: var(--muted);
+        margin-bottom: 14px;
+        flex: 1;
+      }
+
+      .card-footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-top: 10px;
+        border-top: 1px solid var(--border);
+        font-size: 0.8rem;
+        color: var(--muted);
+      }
+
+      .yt-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-weight: 600;
+      }
+
+      .yt-link:hover {
+        text-decoration: underline;
+      }
+
+      .monetize-box {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 14px;
+        padding: 24px;
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .monetize-box h3 {
+        font-size: 1.15rem;
+        margin-bottom: 4px;
+      }
+      .monetize-box p {
+        color: var(--muted);
+        font-size: 0.9rem;
+        max-width: 620px;
+      }
+
+      footer {
+        text-align: center;
+        padding: 24px 20px;
+        border-top: 1px solid var(--border);
+        color: var(--muted);
+        font-size: 0.84rem;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="hero">
+      <div class="handle-pill">ZENVERSE • @the_zentraveler</div>
+      <h1>ZENVERSE Video Hub</h1>
+      <p>
+        Call of Duty sniper highlights, scenic travel & wildlife vlogs, and
+        daily Shorts—kept fast and synced with YouTube.
+      </p>
+      <div class="cta-row">
+        <a
+          href="https://www.youtube.com/@the_zentraveler?sub_confirmation=1"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-primary"
+          >Subscribe on YouTube</a
+        >
+        <a
+          href="https://www.instagram.com/the_zentraveler"
+          target="_blank"
+          rel="noopener"
+          class="btn btn-secondary"
+          >Instagram @the_zentraveler</a
+        >
+      </div>
+    </header>
+
+    <main class="container">
+      <div class="top-bar">
+        <div class="filter-bar" role="tablist">
+          <button class="filter-btn active" data-filter="all">
+            All Releases
+          </button>
+          <button class="filter-btn" data-filter="gaming">
+            🎯 Gaming & Sniping
+          </button>
+          <button class="filter-btn" data-filter="travel">
+            🏔️ Travel & Vlogs
+          </button>
+          <button class="filter-btn" data-filter="shorts">
+            ⚡ Shorts Only
+          </button>
+        </div>
+        <div class="sync-status" id="sync-status">Feed: Built-in snapshot</div>
+      </div>
+
+      <section id="videos-section">
+        <h2 class="section-title">Featured Videos & Vlogs</h2>
+        <div class="video-grid" id="video-grid"></div>
+      </section>
+
+      <section id="shorts-section">
+        <h2 class="section-title">⚡ Trending Shorts</h2>
+        <div class="shorts-grid" id="shorts-grid"></div>
+      </section>
+
+      <section class="monetize-box">
+        <div>
+          <h3>Creator Gear, Editing Setup & Collabs</h3>
+          <p>
+            Gaming setup, travel & wildlife clips, and creator collaborations
+            for @the_zentraveler.
+          </p>
+        </div>
+        <a
+          href="mailto:collab@akash5523.github.io/zenverse"
+          class="btn btn-primary"
+          >Get in Touch</a
+        >
+      </section>
+    </main>
+
+    <footer>
+      <p>© <span id="year"></span> ZENVERSE (@the_zentraveler).</p>
+    </footer>
+
+    <script id="schema-script" type="application/ld+json"></script>
+
+    <script>
+      // Fallback list so index.html works immediately even before videos.json exists
+      const FALLBACK_VIDEOS = [
+        {
+          id: "ufsJKlF3cJs",
+          type: "short",
+          category: "gaming",
+          title: "THE LAST STAND | COD Cinematic Gameplay #shorts",
+          desc: "60 seconds of close-quarters sniper clutches and 1v4 Call of Duty Mobile action.",
+          date: "2026-12-11",
+        },
+      ];
+
+      let currentVideos = FALLBACK_VIDEOS;
+      let activeFilter = "all";
+
+      document.getElementById("year").textContent = new Date().getFullYear();
+
+      function createCard(item) {
+        const isShort = item.type === "short";
+        const ytUrl = isShort
+          ? `https://www.youtube.com/shorts/${item.id}`
+          : `https://www.youtube.com/watch?v=${item.id}`;
+        const thumbUrl = `https://i.ytimg.com/vi/${item.id}/hqdefault.jpg`;
+
+        const card = document.createElement("article");
+        card.className = `card ${isShort ? "shorts-card" : ""}`;
+
+        card.innerHTML = `
         <div class="thumb-wrap" role="button" tabindex="0" aria-label="Play ${item.title}">
           <img src="${thumbUrl}" alt="${item.title}" loading="lazy" />
           <div class="play-badge"><div class="play-circle">▶</div></div>
@@ -416,98 +491,107 @@
         </div>
       `;
 
-      const thumb = card.querySelector(".thumb-wrap");
-      const loadPlayer = () => {
-        thumb.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${item.id}?autoplay=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
-      };
-      thumb.addEventListener("click", loadPlayer);
-      thumb.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          loadPlayer();
-        }
-      });
-
-      return card;
-    }
-
-    function updateSchema(videos) {
-      const schemaData = {
-        "@context": "https://schema.org",
-        "@type": "ItemList",
-        "name": "ZENVERSE (@the_zentraveler) Video Catalog",
-        "itemListElement": videos.map((v, idx) => ({
-          "@type": "ListItem",
-          "position": idx + 1,
-          "item": {
-            "@type": "VideoObject",
-            "name": v.title,
-            "description": v.desc,
-            "thumbnailUrl": `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
-            "uploadDate": `${v.date}T00:00:00Z`,
-            "embedUrl": `https://www.youtube.com/embed/${v.id}`
+        const thumb = card.querySelector(".thumb-wrap");
+        const loadPlayer = () => {
+          thumb.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${item.id}?autoplay=1&rel=0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>`;
+        };
+        thumb.addEventListener("click", loadPlayer);
+        thumb.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            loadPlayer();
           }
-        }))
-      };
-      document.getElementById("schema-script").textContent = JSON.stringify(schemaData);
-    }
-
-    function renderAll() {
-      const videoGrid = document.getElementById("video-grid");
-      const shortsGrid = document.getElementById("shorts-grid");
-      const videosSection = document.getElementById("videos-section");
-      const shortsSection = document.getElementById("shorts-section");
-
-      videoGrid.innerHTML = "";
-      shortsGrid.innerHTML = "";
-
-      currentVideos.forEach(item => {
-        const matchesFilter =
-          activeFilter === "all" ||
-          (activeFilter === "shorts" && item.type === "short") ||
-          item.category === activeFilter;
-
-        if (!matchesFilter) return;
-
-        if (item.type === "short") {
-          shortsGrid.appendChild(createCard(item));
-        } else {
-          videoGrid.appendChild(createCard(item));
-        }
-      });
-
-      videosSection.style.display = videoGrid.children.length ? "block" : "none";
-      shortsSection.style.display = shortsGrid.children.length ? "block" : "none";
-      updateSchema(currentVideos);
-    }
-
-    document.querySelectorAll(".filter-btn").forEach(btn => {
-      btn.addEventListener("click", () => {
-        document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
-        btn.classList.add("active");
-        activeFilter = btn.dataset.filter;
-        renderAll();
-      });
-    });
-
-    // Try loading automated RSS-generated videos.json when served over HTTP(S)
-    if (window.location.protocol.startsWith("http")) {
-      fetch("./videos.json", { cache: "no-store" })
-        .then(res => (res.ok ? res.json() : null))
-        .then(data => {
-          if (data && Array.isArray(data.videos) && data.videos.length > 0) {
-            currentVideos = data.videos;
-            const label = data.updated_at ? `RSS Synced: ${data.updated_at}` : "RSS Synced";
-            document.getElementById("sync-status").textContent = label;
-            renderAll();
-          }
-        })
-        .catch(() => {
-          // Keep FALLBACK_VIDEOS silently if videos.json isn't created yet
         });
-    }
 
-    renderAll();
-  </script>
-</body>
+        return card;
+      }
+
+      function updateSchema(videos) {
+        const schemaData = {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          name: "ZENVERSE (@the_zentraveler) Video Catalog",
+          itemListElement: videos.map((v, idx) => ({
+            "@type": "ListItem",
+            position: idx + 1,
+            item: {
+              "@type": "VideoObject",
+              name: v.title,
+              description: v.desc,
+              thumbnailUrl: `https://i.ytimg.com/vi/${v.id}/hqdefault.jpg`,
+              uploadDate: `${v.date}T00:00:00Z`,
+              embedUrl: `https://www.youtube.com/embed/${v.id}`,
+            },
+          })),
+        };
+        document.getElementById("schema-script").textContent =
+          JSON.stringify(schemaData);
+      }
+
+      function renderAll() {
+        const videoGrid = document.getElementById("video-grid");
+        const shortsGrid = document.getElementById("shorts-grid");
+        const videosSection = document.getElementById("videos-section");
+        const shortsSection = document.getElementById("shorts-section");
+
+        videoGrid.innerHTML = "";
+        shortsGrid.innerHTML = "";
+
+        currentVideos.forEach((item) => {
+          const matchesFilter =
+            activeFilter === "all" ||
+            (activeFilter === "shorts" && item.type === "short") ||
+            item.category === activeFilter;
+
+          if (!matchesFilter) return;
+
+          if (item.type === "short") {
+            shortsGrid.appendChild(createCard(item));
+          } else {
+            videoGrid.appendChild(createCard(item));
+          }
+        });
+
+        videosSection.style.display = videoGrid.children.length
+          ? "block"
+          : "none";
+        shortsSection.style.display = shortsGrid.children.length
+          ? "block"
+          : "none";
+        updateSchema(currentVideos);
+      }
+
+      document.querySelectorAll(".filter-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document
+            .querySelectorAll(".filter-btn")
+            .forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          activeFilter = btn.dataset.filter;
+          renderAll();
+        });
+      });
+
+      // Try loading automated RSS-generated videos.json when served over HTTP(S)
+      if (window.location.protocol.startsWith("http")) {
+        fetch("./videos.json", { cache: "no-store" })
+          .then((res) => (res.ok ? res.json() : null))
+          .then((data) => {
+            if (data && Array.isArray(data.videos) && data.videos.length > 0) {
+              currentVideos = data.videos;
+              const label = data.updated_at
+                ? `RSS Synced: ${data.updated_at}`
+                : "RSS Synced";
+              document.getElementById("sync-status").textContent = label;
+              renderAll();
+            }
+          })
+          .catch(() => {
+            // Keep FALLBACK_VIDEOS silently if videos.json isn't created yet
+          });
+      }
+
+      renderAll();
+    </script>
+  </body>
 </html>
