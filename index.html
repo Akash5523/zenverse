@@ -543,7 +543,7 @@ function openTheater(item) {
   $("theater-meta").innerHTML = `<span class="cat-badge">${esc(item.category)}</span><span>${esc(item.date)}</span>`;
   dialog.classList.toggle("is-short", isShort);
   const f = document.createElement("iframe");
-  f.src = `https://www.youtube.com/embed/${item.id}?autoplay=1&rel=0&playsinline=1`;
+  f.src = `https://www.youtube.com/embed/${item.id}?rel=0&playsinline=1`;
   f.title = item.title;
   f.referrerPolicy = "strict-origin-when-cross-origin";
   f.allow = "accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share";
