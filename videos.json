@@ -1,6 +1,22 @@
 {
-  "updated_at": "2026-12-29 14:28 UTC",
+  "updated_at": "2026-12-29 23:01 UTC",
   "videos": [
+    {
+      "id": "HmVM868LqGo",
+      "type": "short",
+      "category": "gaming",
+      "title": "The Ghost | Gameplay | Dare to Play",
+      "desc": "Watch full video on channel.",
+      "date": "2026-12-29"
+    },
+    {
+      "id": "cDCiQltzZMk",
+      "type": "video",
+      "category": "gaming",
+      "title": "The Ghost | Gameplay 🔥",
+      "desc": "#gameplay #theghost #games #explore #play",
+      "date": "2026-12-29"
+    },
     {
       "id": "Qj5gupzEIZ4",
       "type": "short",
@@ -104,22 +120,6 @@
       "title": "Close Fight 💀 Call of duty Gameplay #callofduty #shorts #gameplay #games #ytshorts #trending #viral",
       "desc": "Watch Close Fight 💀 Call of duty Gameplay #callofduty #shorts #gameplay #games #ytshorts #trending #viral on ZENVERSE (@the_zentraveler).",
       "date": "2026-12-14"
-    },
-    {
-      "id": "0pGufDI5XfQ",
-      "type": "video",
-      "category": "gaming",
-      "title": "A day in Battle royal 💀 #callofduty",
-      "desc": "#gaming #gameplay #battleroyale #codm #games #viral #trending",
-      "date": "2026-12-14"
-    },
-    {
-      "id": "h-JUKZkzKSM",
-      "type": "short",
-      "category": "gaming",
-      "title": "Hold my Beer 🍺 Call of Duty Gameplay🔥 #callofduty #gaming #gameplay #games #ytshorts #shorts #viral",
-      "desc": "Watch Hold my Beer 🍺 Call of Duty Gameplay🔥 #callofduty #gaming #gameplay #games #ytshorts #shorts #viral on ZENVERSE (@the_zentraveler).",
-      "date": "2026-12-13"
     }
   ]
 }
